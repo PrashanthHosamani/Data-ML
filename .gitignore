@@ -1,0 +1,10 @@
+# Ignore datasets
+*.xlsx
+*.xlsb
+*.csv
+
+# Mac
+.DS_Store
+
+# Python
+__pycache__/
